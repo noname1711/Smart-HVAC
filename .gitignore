@@ -1,0 +1,68 @@
+# =========================
+
+# Python virtual environment
+
+# =========================
+
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+
+# Python cache files
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# =========================
+
+# Jupyter Notebook checkpoints
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# IDE / Editor settings
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# OS generated files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+
+# =========================
+
+# Temporary files
+
+# =========================
+
+*.tmp
+*.temp
+

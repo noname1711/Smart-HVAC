@@ -1,0 +1,10 @@
+Action,Count,Window_Status,AC_Status,Target_Temp,Ý nghĩa
+12,8,1,0,0,"Tắt AC, mở cửa"
+0,5,0,0,0,"Tắt AC, đóng cửa"
+8,3,0,1,27,"Bật AC, đóng cửa, đặt 27°C"
+4,2,0,1,23,"Bật AC, đóng cửa, đặt 23°C"
+19,1,1,1,26,"Bật AC, mở cửa, đặt 26°C"
+6,1,0,1,25,"Bật AC, đóng cửa, đặt 25°C"
+21,1,1,1,28,"Bật AC, mở cửa, đặt 28°C"
+15,1,1,1,22,"Bật AC, mở cửa, đặt 22°C"
+20,1,1,1,27,"Bật AC, mở cửa, đặt 27°C"

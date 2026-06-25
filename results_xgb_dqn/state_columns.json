@@ -1,0 +1,10 @@
+[
+  "Indoor_Temp",
+  "Indoor_RH",
+  "Outdoor_Temp",
+  "Outdoor_RH",
+  "Rain",
+  "Cloud",
+  "Windspeed",
+  "Hour"
+]

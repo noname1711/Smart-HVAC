@@ -1,0 +1,23 @@
+[
+  "AC_Status",
+  "Window_Status",
+  "CLast_Time",
+  "CLast_Time_T",
+  "WLast_Time",
+  "WLast_Time_T",
+  "Indoor_Temp",
+  "Indoor_RH",
+  "Outdoor_Temp",
+  "Outdoor_RH",
+  "Rain",
+  "Cloud",
+  "Windspeed",
+  "Month",
+  "Hour",
+  "Room_ID",
+  "City",
+  "Next_Outdoor_Temp",
+  "Next_Outdoor_RH",
+  "Differ_Outdoor_Temp",
+  "Target_Temp"
+]

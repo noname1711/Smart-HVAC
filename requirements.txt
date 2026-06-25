@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+tensorflow
+jupyter
+notebook
+ipykernel
+scikit-optimize
+joblib

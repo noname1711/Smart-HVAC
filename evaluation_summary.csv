@@ -1,0 +1,4 @@
+Scenario,Comfort_Hours,Comfort_Ratio,AC_Runtime_Hours,Window_Open_Hours,Energy_kWh_Proxy,Relative_Energy_kWh_per_Comfort_Hour,Estimated_Annual_AC_Electricity_Cost,Total_Reward,Mean_Reward,Comfort_Hours_vs_Baseline,AC_Runtime_vs_Baseline,Energy_vs_Baseline,Comfort_Hours_vs_Occupant,AC_Runtime_vs_Occupant,Energy_vs_Occupant
+Baseline,10.0,0.8333,0.0,0.0,0.0,0.0,0.0,-0.1488,-0.0124,0.0,0.0,0.0,-2.0,-12.0,-10.44
+Occupant Control,12.0,1.0,12.0,12.0,10.44,0.87,762.12,-19.14,-1.595,2.0,12.0,10.44,0.0,0.0,0.0
+DQN Policy,12.0,1.0,1.0,7.0,0.87,0.0725,63.51,0.0,0.0,2.0,1.0,0.87,0.0,-11.0,-9.57
